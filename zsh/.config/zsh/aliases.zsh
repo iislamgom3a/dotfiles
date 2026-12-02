@@ -82,7 +82,7 @@ alias c='opencode'
 alias cm='opencode mini'
 alias win11='docker compose -f $HOME/work/docker-files/win_11.yml up'
 alias y='yazi'
-alias szsh='source ~/.zshrc'
+
 # open a file picked with fzf in nvim
 fopen() {
   local file
@@ -94,10 +94,5 @@ alias b='btop'
 alias x='exit'
 alias cl='clear' 
 
-
-klayout-sky130() {
-    cd ~/gp/sky130_klayout_pdk || return
-    source ~/sky130-env/bin/activate
-    KLAYOUT_PATH=. klayout -e
-}
+alias klayout='QT_QPA_PLATFORM=wayland klayout -e'
 

@@ -3,6 +3,14 @@
 	email = iislamgom3a@gmail.com
 [core]
 	editor = nvim
+	pager = delta
 
 [init]
     defaultBranch = main
+[pager]
+	show = batcat --paging=always -l diff
+[interactive]
+	diffFilter = delta --color-only
+[delta]
+	navigate = true
+	side-by-side = true

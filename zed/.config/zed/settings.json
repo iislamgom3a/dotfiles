@@ -95,7 +95,7 @@
     "trust_all_worktrees": true
   },
   "project_panel": {
-    "hide_gitignore": true,
+    "hide_gitignore": false,
     "button": true,
     "dock": "left"
   },
