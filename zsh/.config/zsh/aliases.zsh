@@ -32,6 +32,7 @@ gsync (){
 #--- neovim  ---#
 alias e='nvim'
 alias v='nvim'
+alias vim='nvim'
 
 #--- system ---#
 alias sleep='systemctl suspend -i'

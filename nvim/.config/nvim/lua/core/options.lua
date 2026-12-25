@@ -1,3 +1,4 @@
+vim.o.relativenumber = false
 vim.o.wrap = false
 vim.o.shiftwidth = 4
 vim.o.tabstop = 4
@@ -8,7 +9,7 @@ vim.o.clipboard = "unnamedplus"
 vim.o.mouse = "a"
 vim.o.writebackup = false
 vim.o.scrolloff = 15
-vim.o.colorcolumn = "100"
+vim.o.colorcolumn = "88"
 vim.o.signcolumn = "yes"
 vim.autoindent = true
 vim.o.winborder = "rounded"
@@ -31,3 +32,13 @@ vim.api.nvim_create_autocmd("FileType", {
 		vim.opt_local.concealcursor = ""
 	end,
 })
+
+-- if not vim.env.XAUTHORITY or vim.env.XAUTHORITY == "" then
+--     local auth = vim.fn.glob(
+--         "/run/user/" .. vim.fn.getuid() .. "/.mutter-Xwaylandauth.*"
+--     )
+--
+--     if auth ~= "" then
+--         vim.env.XAUTHORITY = auth
+--     end
+-- end
